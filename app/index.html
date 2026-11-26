@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — Household Budget</title>
+<meta name="description" content="Hearth keeps a household's money in one calm place: spending, budgets, bills and savings goals, all working offline in your browser.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">⌂</span>
+    <span class="brand-name">Hearth</span>
+    <span class="brand-tag">household budget</span>
+  </a>
+  <nav class="topnav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/insights" data-route="insights">Insights</a>
+  </nav>
+  <div class="month-picker">
+    <button id="prev-month" type="button" aria-label="Previous month">‹</button>
+    <span id="current-month" aria-live="polite">November 2026</span>
+    <button id="next-month" type="button" aria-label="Next month">›</button>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<nav class="bottomnav" aria-label="Sections">
+  <a href="#/" data-route="">⌂<span>Home</span></a>
+  <a href="#/transactions" data-route="transactions">⇄<span>Money</span></a>
+  <a href="#/budgets" data-route="budgets">◐<span>Budgets</span></a>
+  <a href="#/bills" data-route="bills">▤<span>Bills</span></a>
+  <a href="#/goals" data-route="goals">◎<span>Goals</span></a>
+  <a href="#/insights" data-route="insights">↗<span>Insights</span></a>
+</nav>
+<footer class="site-footer">
+  <p>Hearth keeps your household's money on your own device — nothing leaves your browser. Demo data is included so every page has real figures; reset it any time from the dashboard.</p>
+  <p><a href="#/insights">How Hearth figures your numbers</a> · Built for the make.fun household budget bounty.</p>
+</footer>
+<div id="modal-root"></div>
+<div id="toast-root" aria-live="polite"></div>
+</body>
+</html>
